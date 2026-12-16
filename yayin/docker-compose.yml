@@ -1,5 +1,8 @@
 # Sunucu (VPS) üzerinde gerçek akış: http://SUNUCU_IP:8000/canli
-# Kullanım: cp .env.ornek .env  (şifreleri değiştirin)  &&  docker compose up -d
+# Kullanım: cp .env.ornek .env  (şifreleri ve yayın anahtarlarını girin)
+#   Sadece radyo:                docker compose up -d
+#   Radyo + YouTube:             docker compose --profile youtube up -d
+#   Radyo + YouTube + Twitch:    docker compose --profile youtube --profile twitch up -d
 services:
   icecast:
     image: libretime/icecast:2.4.4
@@ -34,3 +37,27 @@ services:
                curl -fsSL "$$M3U_URL" -o /tmp/y.m3u && grep -q "^#EXTM3U" /tmp/y.m3u && mv /tmp/y.m3u /yayin/yayin.m3u;
                sleep 3600;
              done'
+
+  # YouTube Canlı: radyo sesi + kapak görseli -> RTMP
+  youtube:
+    profiles: ["youtube"]
+    image: alpine:3.20
+    restart: unless-stopped
+    depends_on: [liquidsoap]
+    volumes:
+      - ./video:/video:ro
+    environment:
+      RTMP_URL: rtmp://a.rtmp.youtube.com/live2/${YOUTUBE_YAYIN_ANAHTARI}
+    entrypoint: ["sh", "-c", "apk add --no-cache ffmpeg curl jq font-dejavu >/dev/null && exec /video/yayinla.sh"]
+
+  # Twitch: aynı görüntü ve ses
+  twitch:
+    profiles: ["twitch"]
+    image: alpine:3.20
+    restart: unless-stopped
+    depends_on: [liquidsoap]
+    volumes:
+      - ./video:/video:ro
+    environment:
+      RTMP_URL: rtmp://live.twitch.tv/app/${TWITCH_YAYIN_ANAHTARI}
+    entrypoint: ["sh", "-c", "apk add --no-cache ffmpeg curl jq font-dejavu >/dev/null && exec /video/yayinla.sh"]

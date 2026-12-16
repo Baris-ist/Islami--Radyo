@@ -30,6 +30,26 @@ cd yayin && cp .env.ornek .env   # şifreleri değiştirin
 docker compose up -d
 ```
 
+## YouTube ve Twitch canlı yayını
+
+Radyo sesi, kapak görseli (`yayin/video/kapak.png`) ve ekranın altındaki "Şimdi çalıyor"
+yazısıyla birlikte 720p video olarak YouTube'a ve/veya Twitch'e gönderilir.
+7/24 açık bir sunucu (VPS, en az 2 çekirdek) gerekir. GitHub Pages video yayını yapamaz.
+
+1. **YouTube:** YouTube Studio → Canlı yayın (ilk kez açılıyorsa onay 24 saat sürebilir) →
+   **Yayın anahtarını** kopyalayın. Gecikme modu: "Normal". Yayını "Herkese açık" yapın.
+2. **Twitch:** Creator Dashboard → Ayarlar → Yayın → **Birincil yayın anahtarı**.
+3. Anahtarları `yayin/.env` dosyasına yazın (bu dosya depoya **eklenmez**, anahtarı kimseyle paylaşmayın).
+4. Başlatın:
+   ```bash
+   cd yayin
+   docker compose --profile youtube up -d                     # radyo + YouTube
+   docker compose --profile youtube --profile twitch up -d    # radyo + YouTube + Twitch
+   ```
+
+Not: Telifsiz kayıtlar bile YouTube'un otomatik telif sisteminde (Content ID) yanlışlıkla
+işaretlenebilir. Böyle bir uyarıda Commons'taki lisans sayfasını kanıt göstererek itiraz edin.
+
 ## İçerik ekleme
 
 1. Actions → **"Aday kayıt tara"** → Commons'tan lisansı uygun adaylar bir Pull Request ile
