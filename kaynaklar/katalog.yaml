@@ -1,0 +1,35 @@
+# YAYIN KATALOĞU
+# Bu dosyadaki kayıtlar, scripts/derle.py ile doğrulanıp yayın akışına (web/playlist.json) dönüşür.
+# Kurallar için: YAYIN_ILKELERI.md
+#
+# Bir kayıt ancak şu durumda yayına girer:
+#   - onay: true  (biri baştan sona dinledi: enstrüman yok / sadece def, içerik sahih)
+#   - lisans Commons API'den (veya yerel kayıtta izin belgesiyle) doğrulandı
+#
+# Alanlar:
+#   tur:        kuran | ilahi | sohbet
+#   kaynak:     commons | yerel
+#   dosya:      commons ise "File:..." başlığı; yerel ise web/ses/ altındaki dosya adı
+#   baslik:     oynatıcıda görünen ad
+#   onay:       true/false  (insan onayı)
+#   onaylayan:  onaylayan kişi
+#   onay_tarihi: YYYY-AA-GG
+#   not:        (isteğe bağlı) kontrol notu
+#   Yerel kayıtlar için ek zorunlu alanlar: sanatci, lisans (CC0 / CC BY 4.0 vb.), izin_belgesi, sure_sn
+#
+# Yeni aday bulmak için: GitHub > Actions > "Aday kayıt tara" (kaynaklar/adaylar.yaml üretir).
+# Adayı dinleyin, uygunsa buraya taşıyıp onay: true yapın.
+#
+# Örnek (commons):
+#   - tur: ilahi
+#     kaynak: commons
+#     dosya: "File:Ornek_ilahi.ogg"
+#     baslik: "Örnek İlahi (def ile)"
+#     onay: true
+#     onaylayan: "Ad Soyad"
+#     onay_tarihi: "2026-12-16"
+#     not: "Sadece ses ve def, baştan sona dinlendi."
+
+akis_sablonu: [kuran, ilahi, sohbet, ilahi]
+
+kayitlar: []

@@ -1,0 +1,34 @@
+name: Aday kayıt tara
+
+# Commons'tan lisansı uygun adayları bulur ve bir Pull Request açar.
+# Adaylar onay: false gelir; dinlenmeden yayına GİRMEZ.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python scripts/aday_bul.py
+      - name: Pull Request aç
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          dal="aday-$(date +%Y%m%d-%H%M)"
+          git checkout -b "$dal"
+          git add kaynaklar/adaylar.yaml
+          git diff --cached --quiet && { echo "Yeni aday yok"; exit 0; }
+          git commit -m "Yeni aday kayıtlar (dinlenip onaylanmalı)"
+          git push -u origin "$dal"
+          gh pr create --title "Aday kayıtlar: dinleyip onaylayın" \
+            --body "Bu PR yalnızca **aday** listesi ekler; hiçbiri yayına girmez. Her adayı dinleyin, uygunsa katalog.yaml'a taşıyıp onay: true yapın. Kurallar: YAYIN_ILKELERI.md"

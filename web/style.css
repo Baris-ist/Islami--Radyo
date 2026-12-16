@@ -1,0 +1,35 @@
+:root { --yesil: #0f5132; --altin: #c9a227; --zemin: #f6f3ea; --yazi: #1d2a22; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--yazi);
+  background: radial-gradient(circle at 50% 0%, #1c6b47 0%, var(--yesil) 55%, #08301e 100%);
+}
+.kart {
+  width: 100%; max-width: 420px; background: var(--zemin); border-radius: 22px; padding: 28px 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.35); text-align: center; border-top: 6px solid var(--altin);
+}
+.logo { font-size: 40px; color: var(--altin); line-height: 1; }
+h1 { margin: 6px 0 2px; font-size: 26px; color: var(--yesil); }
+.alt { margin: 0; font-size: 13px; opacity: .75; }
+.canli { margin: 16px auto; display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700;
+  letter-spacing: .08em; color: #b42318; background: #fde8e7; padding: 4px 12px; border-radius: 99px; }
+.nokta { width: 8px; height: 8px; border-radius: 50%; background: #d92d20; animation: nabiz 1.4s infinite; }
+@keyframes nabiz { 50% { opacity: .25; } }
+.oynat { display: block; margin: 4px auto 0; width: 84px; height: 84px; border-radius: 50%; border: 0; cursor: pointer; font-size: 30px;
+  background: var(--yesil); color: #fff; box-shadow: 0 8px 20px rgba(15,81,50,.4); transition: transform .15s; }
+.oynat:hover { transform: scale(1.05); }
+.oynat:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+.simdi { margin-top: 20px; }
+.etiket { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--yesil); background: #e1efe6; padding: 3px 10px; border-radius: 6px; }
+h2 { margin: 10px 0 4px; font-size: 19px; }
+.sanatci { font-size: 14px; opacity: .8; min-height: 1.2em; }
+.ilerleme { height: 4px; background: #ddd6c4; border-radius: 4px; margin: 14px 0 8px; overflow: hidden; }
+#cubuk { height: 100%; width: 0; background: var(--altin); transition: width 1s linear; }
+.kunye { font-size: 12px; opacity: .7; }
+.kunye a, footer a { color: var(--yesil); }
+.sonraki { margin-top: 16px; font-size: 13px; padding: 10px; background: #ece6d6; border-radius: 10px; }
+.ses { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; }
+.ses input { width: 60%; accent-color: var(--yesil); }
+footer { margin-top: 20px; font-size: 11px; line-height: 1.5; opacity: .7; }

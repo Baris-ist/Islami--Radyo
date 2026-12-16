@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İslami Radyo · 7/24 Canlı</title>
+  <meta name="description" content="7/24 canlı: Kur'an-ı Kerim, enstrümansız ilahiler (sadece def) ve sohbetler. Telifsiz, kaynağı belli yayın.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kart">
+    <header>
+      <div class="logo" aria-hidden="true">☾</div>
+      <h1>İslami Radyo</h1>
+      <p class="alt">Kur'an · İlahi (enstrümansız, sadece def) · Sohbet</p>
+    </header>
+
+    <div class="canli"><span class="nokta"></span> CANLI · 7/24</div>
+
+    <button id="oynat" class="oynat" aria-label="Dinle">▶</button>
+
+    <section class="simdi" aria-live="polite">
+      <div class="etiket" id="tur">—</div>
+      <h2 id="baslik">Yayın yükleniyor…</h2>
+      <div id="sanatci" class="sanatci"></div>
+      <div class="ilerleme"><div id="cubuk"></div></div>
+      <div id="kunye" class="kunye"></div>
+    </section>
+
+    <section class="sonraki">
+      <span>Sıradaki:</span> <strong id="sonraki">—</strong>
+    </section>
+
+    <label class="ses">🔈 <input id="ses" type="range" min="0" max="1" step="0.01" value="0.9" aria-label="Ses düzeyi"></label>
+
+    <footer>
+      Yalnızca telifsiz (Kamu malı, CC0, CC BY, CC BY-SA) ve dinlenerek onaylanmış kayıtlar yayınlanır.
+      <a href="https://github.com/Baris-ist/islami-radyo/blob/main/YAYIN_ILKELERI.md">Yayın ilkeleri</a> ·
+      <a href="https://github.com/Baris-ist/islami-radyo/issues/new?title=Hatal%C4%B1+kay%C4%B1t+bildirimi">Hata bildir</a>
+    </footer>
+  </main>
+  <audio id="ses-oynatici" preload="none"></audio>
+  <script src="akis.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+# Sunucu (VPS) üzerinde gerçek akış: http://SUNUCU_IP:8000/canli
+# Kullanım: cp .env.ornek .env  (şifreleri değiştirin)  &&  docker compose up -d
+services:
+  icecast:
+    image: libretime/icecast:2.4.4
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    environment:
+      ICECAST_SOURCE_PASSWORD: ${ICECAST_SOURCE_PASSWORD}
+      ICECAST_ADMIN_PASSWORD: ${ICECAST_ADMIN_PASSWORD}
+      ICECAST_RELAY_PASSWORD: ${ICECAST_RELAY_PASSWORD}
+
+  liquidsoap:
+    image: savonet/liquidsoap:v2.2.5
+    restart: unless-stopped
+    depends_on: [icecast]
+    command: ["/yayin/radyo.liq"]
+    environment:
+      ICECAST_SOURCE_PASSWORD: ${ICECAST_SOURCE_PASSWORD}
+    volumes:
+      - ./:/yayin:ro
+
+  # Akış listesini her saat GitHub'daki güncel derlemeden çeker.
+  guncelleyici:
+    image: alpine:3.20
+    restart: unless-stopped
+    volumes:
+      - ./:/yayin
+    environment:
+      M3U_URL: ${M3U_URL}
+    command: >
+      sh -c 'apk add --no-cache curl >/dev/null;
+             while true; do
+               curl -fsSL "$$M3U_URL" -o /tmp/y.m3u && grep -q "^#EXTM3U" /tmp/y.m3u && mv /tmp/y.m3u /yayin/yayin.m3u;
+               sleep 3600;
+             done'
