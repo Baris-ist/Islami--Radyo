@@ -6,7 +6,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "IslamiRadyo/1.0 (https://github.com/Baris-ist/islami-radyo; playlist builder)"
+USER_AGENT = "IslamiRadyo/1.0 (https://github.com/Baris-ist/Islami--Radyo; playlist builder)"
 TURLER = {"kuran", "ilahi", "sohbet"}
 
 

@@ -22,7 +22,7 @@ kaynaklar/katalog.yaml ──► scripts/derle.py ──► web/playlist.json �
 ## Kurulum
 
 **Web radyo (GitHub Pages):** Depo Settings → Pages → Source: **GitHub Actions**. Sonra
-Actions → "Yayını derle ve yayınla" → Run workflow. Adres: `https://<kullanıcı>.github.io/islami-radyo/`
+Actions → "Yayını derle ve yayınla" → Run workflow. Adres: `https://<kullanıcı>.github.io/Islami--Radyo/`
 
 **Icecast sunucusu (VPS):**
 ```bash
