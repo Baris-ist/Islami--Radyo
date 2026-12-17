@@ -1,0 +1,4 @@
+# OTOMATİK ÜRETİLDİ - scripts/aday_bul.py
+# Bunlar yalnızca ADAY. Dinleyin; enstrüman yoksa (sadece def olabilir) ve içerik sahihse
+# katalog.yaml'a taşıyıp onay: true, onaylayan ve onay_tarihi alanlarını doldurun.
+adaylar: []
