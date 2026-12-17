@@ -11,19 +11,15 @@ import time
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from ortak import commons_bilgi, kategori_dosyalari, lisans_uygun_mu  # noqa: E402
+from ortak import commons_bilgi, lisans_uygun_mu, ses_ara  # noqa: E402
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 
-# Taranacak kategoriler ve önerilen tür. Tür yalnızca bir ön tahmindir; dinleyen kişi düzeltir.
-KATEGORILER = {
-    "Audio files of Quran recitations": "kuran",
-    "Quran recitations": "kuran",
-    "Audio files of Adhan": "kuran",
-    "Nasheeds": "ilahi",
-    "Ilahi": "ilahi",
-    "Audio files of Islamic sermons": "sohbet",
-    "Khutbah": "sohbet",
+# Commons'ta yapılacak aramalar ve önerilen tür. Tür yalnızca ön tahmindir; dinleyen kişi düzeltir.
+ARAMALAR = {
+    "Quran recitation": "kuran", "surah": "kuran", "tilawat": "kuran", "Kuran": "kuran", "Qur'an": "kuran",
+    "nasheed": "ilahi", "ilahi": "ilahi", "naat": "ilahi", "qasida": "ilahi", "mawlid": "ilahi",
+    "khutbah": "sohbet", "hutbe": "sohbet", "Islamic lecture": "sohbet", "vaaz": "sohbet",
 }
 
 
@@ -32,9 +28,9 @@ def main() -> int:
     mevcut = {k.get("dosya") for k in katalog.get("kayitlar") or []}
 
     adaylar, gorulen = [], set()
-    for kat, tur in KATEGORILER.items():
+    for kat, tur in ARAMALAR.items():
         try:
-            dosyalar = [d for d in kategori_dosyalari(kat) if d not in mevcut and d not in gorulen]
+            dosyalar = [d for d in ses_ara(kat) if d not in mevcut and d not in gorulen]
         except RuntimeError as e:
             print(f"Uyarı: {kat}: {e}")
             continue
@@ -48,10 +44,10 @@ def main() -> int:
                 "tur": tur, "kaynak": "commons", "dosya": d,
                 "baslik": d.removeprefix("File:").rsplit(".", 1)[0].replace("_", " "),
                 "onay": False, "onaylayan": "", "onay_tarihi": "",
-                "not": f"Commons kategorisi: {kat} | Lisans: {b['lisans']} | Sanatçı: {b['sanatci']}"
+                "not": f"Arama: {kat} | Lisans: {b['lisans']} | Sanatçı: {b['sanatci']}"
                        f" | Süre: {round(b['sure_sn'] or 0)} sn | Dinle: {b['sayfa']}",
             })
-        print(f"{kat}: {len(dosyalar)} dosya tarandı")
+        print(f"'{kat}': {len(dosyalar)} yeni dosya tarandı")
         time.sleep(2)
 
     baslik = ("# OTOMATİK ÜRETİLDİ - scripts/aday_bul.py\n"

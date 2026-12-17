@@ -111,3 +111,19 @@ def kategori_dosyalari(kategori: str, limit: int = 500) -> list[str]:
         devam = veri["continue"]
         time.sleep(1)
     return basliklar[:limit]
+
+
+def ses_ara(sorgu: str, limit: int = 100) -> list[str]:
+    """Commons'ta ses dosyası arar (dosya ad alanı, yalnızca ses)."""
+    basliklar, devam = [], {}
+    while len(basliklar) < limit:
+        veri = _get({
+            "action": "query", "list": "search", "srnamespace": "6",
+            "srsearch": f"{sorgu} filetype:audio", "srlimit": "50", **devam,
+        })
+        basliklar += [m["title"] for m in veri.get("query", {}).get("search", [])]
+        if "continue" not in veri:
+            break
+        devam = veri["continue"]
+        time.sleep(1)
+    return basliklar[:limit]

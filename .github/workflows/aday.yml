@@ -26,9 +26,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           dal="aday-$(date +%Y%m%d-%H%M)"
           git checkout -b "$dal"
+          grep -q "^adaylar: \[\]" kaynaklar/adaylar.yaml && { echo "Yeni aday bulunamadı"; exit 0; }
           git add kaynaklar/adaylar.yaml
           git diff --cached --quiet && { echo "Yeni aday yok"; exit 0; }
           git commit -m "Yeni aday kayıtlar (dinlenip onaylanmalı)"
           git push -u origin "$dal"
           gh pr create --title "Aday kayıtlar: dinleyip onaylayın" \
-            --body "Bu PR yalnızca **aday** listesi ekler; hiçbiri yayına girmez. Her adayı dinleyin, uygunsa katalog.yaml'a taşıyıp onay: true yapın. Kurallar: YAYIN_ILKELERI.md"
+            --body "Bu PR yalnızca **aday** listesi ekler; hiçbiri yayına girmez. Her adayı dinleyin, uygunsa katalog.yaml'a taşıyıp onay: true yapın. Kurallar: YAYIN_ILKELERI.md" \
+            || echo "::warning::Pull Request açılamadı (Ayarlar > Actions > 'Allow GitHub Actions to create pull requests' kapalı). Dal hazır: $dal"
