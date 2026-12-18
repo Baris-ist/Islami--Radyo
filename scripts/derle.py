@@ -24,9 +24,15 @@ KOK = pathlib.Path(__file__).resolve().parent.parent
 TARAYICI_UYUMLU = ("audio/mpeg", "audio/mp3")
 
 
+def temiz_url(url: str) -> str:
+    """Commons'un eklediği takip parametrelerini (?utm_source=...) atar."""
+    return (url or "").split("?", 1)[0]
+
+
 def mp3_turevi(url: str) -> str | None:
     """Commons, ses dosyalarının MP3 dönüşümünü sunar (Safari/iOS uyumu için)."""
     onek = "https://upload.wikimedia.org/wikipedia/commons/"
+    url = temiz_url(url)
     if not url or not url.startswith(onek):
         return None
     yol = url[len(onek):]
@@ -104,6 +110,7 @@ def dogrula(katalog: dict, cevrimdisi: bool = False) -> tuple[list[dict], list[s
             if not sure or sure < 5:
                 ret.append(f"[HATA] {ad}: süre okunamadı")
                 continue
+            b["url"] = temiz_url(b["url"])
             kaynaklar = [b["url"]] if b["mime"] in TARAYICI_UYUMLU else [b["url"], mp3_turevi(b["url"])]
             kabul.append({
                 "tur": tur, "baslik": k.get("baslik") or k["dosya"],

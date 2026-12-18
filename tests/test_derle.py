@@ -37,6 +37,8 @@ class Akis(unittest.TestCase):
     def test_mp3_turevi(self):
         self.assertEqual(mp3_turevi("https://upload.wikimedia.org/wikipedia/commons/a/ab/X.ogg"),
                          "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/X.ogg/X.ogg.mp3")
+        self.assertEqual(mp3_turevi("https://upload.wikimedia.org/wikipedia/commons/a/ab/X.ogg?utm_source=commons.wikimedia.org"),
+                         "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/X.ogg/X.ogg.mp3")
 
 
 if __name__ == "__main__":
