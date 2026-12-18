@@ -1,5 +1,255 @@
 {
  "baslangic": "2025-01-01T00:00:00Z",
- "toplam_sure_sn": 0,
- "akis": []
+ "toplam_sure_sn": 10084.61,
+ "akis": [
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Hicr Sûresi – Muhammed Sıddık el-Minşâvî",
+   "sanatci": "Mohamed Siddiq El-Minshawi",
+   "lisans": "Public domain",
+   "lisans_url": "",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Sura_Minshawi_15.ogg",
+   "sure_sn": 857.42,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sura_Minshawi_15.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/aa/Sura_Minshawi_15.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Sura_Minshawi_15.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Mülk Sûresi (mücevved)",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_67,_Surah_Al-Mulk_(Mujawwad)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 820.1,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/9/9b/Chapter_67%2C_Surah_Al-Mulk_%28Mujawwad%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Âyetü'l-Kürsî – Abdurrahman es-Sudeys",
+   "sanatci": "http://www.versebyversequran.com",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Ayatul_Kursi_by_AbdurRahman_Al_Sudais.wav",
+   "sure_sn": 37.83,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ayatul_Kursi_by_AbdurRahman_Al_Sudais.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e5/Ayatul_Kursi_by_AbdurRahman_Al_Sudais.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Ayatul_Kursi_by_AbdurRahman_Al_Sudais.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Yûsuf Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_12,_Yusuf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 2790.19,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/a3/Chapter_12%2C_Yusuf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Fâtiha Sûresi – Saad el-Gamidi",
+   "sanatci": "Saad Al-Ghamdi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Surah_Fathia_Saad_Al-Ghamdi.ogg",
+   "sure_sn": 41.3,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Surah_Fathia_Saad_Al-Ghamdi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/Surah_Fathia_Saad_Al-Ghamdi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Surah_Fathia_Saad_Al-Ghamdi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Rahmân Sûresi (mücevved)",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_55,_Ar-Rahman_(Mujawwad)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 1146.15,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/01/Chapter_55%2C_Ar-Rahman_%28Mujawwad%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · İbrâhim Sûresi 35-41 – Muhammed Eyyûb",
+   "sanatci": "Muhammad Ayyub",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Shaykh_Muhammad_Ayyub_-_Surah_Ibrahim_35-41.wav",
+   "sure_sn": 136.63,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shaykh_Muhammad_Ayyub_-_Surah_Ibrahim_35-41.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/Shaykh_Muhammad_Ayyub_-_Surah_Ibrahim_35-41.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Shaykh_Muhammad_Ayyub_-_Surah_Ibrahim_35-41.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Vâkıa Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_56,_Al-Waqi%27a_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 683.39,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/86/Chapter_56%2C_Al-Waqi%27a_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Fâtiha Sûresi – Mâhir el-Muaykılî",
+   "sanatci": "Maher al-Mu'aiqali",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Surat_al-Fatiha_Recited_by_Maher_al-Muaiqaly.ogg",
+   "sure_sn": 34.82,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/9/9e/Surat_al-Fatiha_Recited_by_Maher_al-Muaiqaly.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Surat_al-Fatiha_Recited_by_Maher_al-Muaiqaly.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Surat_al-Fatiha_Recited_by_Maher_al-Muaiqaly.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Meryem Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_19,_Maryam_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 1431.98,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chapter_19%2C_Maryam_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · A'lâ Sûresi – Abdulbârî es-Subeytî",
+   "sanatci": "Abdul Bari Al Thubaity",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Surah_Ala_-_Abdulbari_ath-Thubaity.wav",
+   "sure_sn": 68.04,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/6e/Surah_Ala_-_Abdulbari_ath-Thubaity.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Surah_Ala_-_Abdulbari_ath-Thubaity.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Surah_Ala_-_Abdulbari_ath-Thubaity.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Nebe Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_78,_An-Naba_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 303.49,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/38/Chapter_78%2C_An-Naba_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · En'âm Sûresi (bölüm) – Muhammed Sıddık el-Minşâvî",
+   "sanatci": "Muhammad Siddiq Al-Minshawi",
+   "lisans": "Public domain",
+   "lisans_url": "",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Surat_Al-An%27am.wav",
+   "sure_sn": 82.53,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/Surat_Al-An%27am.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e2/Surat_Al-An%27am.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Surat_Al-An%27am.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Fecr Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_89._Al-Fajr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 239.93,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/36/Chapter_89._Al-Fajr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Nisâ Sûresi (bölüm) – Ali Câbir",
+   "sanatci": "Ali Abdullah Jaber",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Ali_Jaber_Recitation_of_Surah_Nisa.wav",
+   "sure_sn": 45.2,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/15/Ali_Jaber_Recitation_of_Surah_Nisa.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/Ali_Jaber_Recitation_of_Surah_Nisa.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Ali_Jaber_Recitation_of_Surah_Nisa.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Secde Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_32,_As-Sajdah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 570.62,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Chapter_32%2C_As-Sajdah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Kadir Sûresi – Abdullah el-Matrûd",
+   "sanatci": "Abdullah Al Matrood",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Surah_Qadr_-_Abdullah_Al_Matroud.wav",
+   "sure_sn": 40.29,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/Surah_Qadr_-_Abdullah_Al_Matroud.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/Surah_Qadr_-_Abdullah_Al_Matroud.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/Surah_Qadr_-_Abdullah_Al_Matroud.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original.mp3"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Tûr Sûresi",
+   "sanatci": "Atcovi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Chapter_52,_At-Tur_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "sure_sn": 491.7,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chapter_52%2C_At-Tur_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Zümer Sûresi 68-72 – İbrâhim ed-Dersî",
+   "sanatci": "Ibrahim Al-Darsi",
+   "lisans": "Public domain",
+   "lisans_url": "",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Ibrahim_Al-Darsi_reciting_Az-Zumar_surah,_verses_68-72.mp3",
+   "sure_sn": 175.93,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/7/75/Ibrahim_Al-Darsi_reciting_Az-Zumar_surah%2C_verses_68-72.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  },
+  {
+   "tur": "kuran",
+   "baslik": "Kur'an-ı Kerim · Fetih Sûresi 29 – Ali el-Haccâr",
+   "sanatci": "Ali El Haggar",
+   "lisans": "Public domain",
+   "lisans_url": "",
+   "kaynak_sayfa": "https://commons.wikimedia.org/wiki/File:Ali_Al-Hajjar_reciting_Al-Fath_surah,_verse_29.mp3",
+   "sure_sn": 87.07,
+   "ses": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/64/Ali_Al-Hajjar_reciting_Al-Fath_surah%2C_verse_29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   ]
+  }
+ ]
 }
