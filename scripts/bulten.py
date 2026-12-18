@@ -81,6 +81,7 @@ def rss_oku(url: str) -> list[dict]:
 def haberleri_topla(ayar: dict, simdi: dt.datetime) -> list[dict]:
     kelimeler = [kucuk(k) for k in ayar.get("anahtar_kelimeler", [])]
     haric = [kucuk(k) for k in ayar.get("haric_kelimeler", [])]
+    haric_kaynak = [kucuk(k) for k in ayar.get("haric_kaynaklar", [])]
     desen = re.compile(r"(?<![a-zçğıöşü])(" + "|".join(map(re.escape, kelimeler)) + ")") if kelimeler else None
     sinir = simdi - dt.timedelta(hours=24)
     toplu, gorulen = [], set()
@@ -95,6 +96,8 @@ def haberleri_topla(ayar: dict, simdi: dt.datetime) -> list[dict]:
             if not o["baslik"] or (o["tarih"] and o["tarih"] < sinir):
                 continue
             metin = kucuk(o["baslik"] + " " + o["ozet"])
+            if any(h in kucuk(o["yayinci"]) for h in haric_kaynak):
+                continue
             if any(h in metin for h in haric):
                 continue
             if k.get("filtre", True) and not (desen and desen.search(metin)):
@@ -119,6 +122,9 @@ Kesin kurallar:
 - Her haber, kaynağını söyleyerek başlasın; örneğin "Anadolu Ajansı'nın haberine göre, ...".
 - Yorum yapma, hüküm veya fetva verme, siyasi görüş bildirme, bir grubu veya mezhebi kötüleme.
 - Şiddet içeren haberlerde ayrıntıya girmeden, ölçülü bir dille yalnızca olguyu aktar.
+- Siyasi tartışma, parti veya politikacı açıklaması, polemik, eleştiri yazısı, köşe yazısı, reklam, ilan, vefat listesi ve namaz vakti/fiyat listesi gibi haber olmayan içerikleri seçme.
+- Önceliği ulusal ajanslara ve kurumsal kaynaklara ver (Anadolu Ajansı, TRT, Diyanet Haber gibi); aynı olayı birden çok kaynak veriyorsa birini seç.
+- İslam dünyasından ve Türkiye'den, dinleyiciyi bilgilendiren önemli gelişmeleri seç; yerel ve önemsiz haberleri ancak başka haber yoksa al.
 - Dini konulu olmayan haberleri alma. Doğrulanmamış veya iddia niteliğindeki haberleri "iddia edildi" diye belirtmeden aktarma.
 - Dinleyiciler için en önemli 4 ile 7 arasında haber seç. Uygun haber azsa daha azını seç; hiç yoksa boş liste döndür.
 - Metin yüksek sesle okunacak: kısaltma, parantez, emoji, madde işareti kullanma. Sayıları rakamla yazabilirsin.

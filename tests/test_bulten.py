@@ -55,6 +55,12 @@ class Toplama(unittest.TestCase):
         self.assertEqual(aksa["kaynak"], "Yeni Haber")
         self.assertNotIn("<", next(x for x in h if "Diyanet" in x["baslik"])["ozet"])
 
+    def test_sosyal_medya_dislanir(self):
+        ayar = {"rss": [{"ad": "Örnek", "url": "file://" + self.tmp.name, "filtre": False}],
+                "anahtar_kelimeler": [], "haric_kaynaklar": ["yeni haber"]}
+        basliklar = [x["baslik"] for x in bulten.haberleri_topla(ayar, self.simdi)]
+        self.assertNotIn("Mescid-i Aksa'da teravih kılındı", basliklar)
+
     def test_bozuk_kaynak_digerlerini_durdurmaz(self):
         ayar = {"rss": [{"ad": "Bozuk", "url": "file:///yok/boyle-dosya.rss"},
                         {"ad": "Örnek", "url": "file://" + self.tmp.name, "filtre": False}],

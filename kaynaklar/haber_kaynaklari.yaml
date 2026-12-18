@@ -53,3 +53,13 @@ haric_kelimeler:
   - hacim
   - hacker
   - islamabad
+
+# Bu yayıncılardan gelen haberler hiç alınmaz (sosyal medya, doğrulanamayan paylaşımlar).
+haric_kaynaklar:
+  - facebook
+  - instagram
+  - twitter
+  - x.com
+  - youtube
+  - tiktok
+  - ekşi
