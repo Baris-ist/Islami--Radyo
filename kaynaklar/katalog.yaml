@@ -32,4 +32,164 @@
 
 akis_sablonu: [kuran, ilahi, sohbet, ilahi]
 
-kayitlar: []
+kayitlar:
+- tur: kuran
+  kaynak: commons
+  dosya: File:Sura Minshawi 15.ogg
+  baslik: Kur'an-ı Kerim · Hicr Sûresi – Muhammed Sıddık el-Minşâvî
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 67, Surah Al-Mulk (Mujawwad) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Mülk Sûresi (mücevved)
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Ayatul Kursi by AbdurRahman Al Sudais.wav
+  baslik: Kur'an-ı Kerim · Âyetü'l-Kürsî – Abdurrahman es-Sudeys
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 12, Yusuf (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Yûsuf Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Surah Fathia Saad Al-Ghamdi.ogg
+  baslik: Kur'an-ı Kerim · Fâtiha Sûresi – Saad el-Gamidi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 55, Ar-Rahman (Mujawwad) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Rahmân Sûresi (mücevved)
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Shaykh Muhammad Ayyub - Surah Ibrahim 35-41.wav
+  baslik: Kur'an-ı Kerim · İbrâhim Sûresi 35-41 – Muhammed Eyyûb
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 56, Al-Waqi'a (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Vâkıa Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Surat al-Fatiha Recited by Maher al-Muaiqaly.ogg
+  baslik: Kur'an-ı Kerim · Fâtiha Sûresi – Mâhir el-Muaykılî
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 19, Maryam (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Meryem Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Surah Ala - Abdulbari ath-Thubaity.wav
+  baslik: Kur'an-ı Kerim · A'lâ Sûresi – Abdulbârî es-Subeytî
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 78, An-Naba (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Nebe Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Surat Al-An'am.wav
+  baslik: Kur'an-ı Kerim · En'âm Sûresi (bölüm) – Muhammed Sıddık el-Minşâvî
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 89. Al-Fajr (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Fecr Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Ali Jaber Recitation of Surah Nisa.wav
+  baslik: Kur'an-ı Kerim · Nisâ Sûresi (bölüm) – Ali Câbir
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 32, As-Sajdah (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Secde Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Surah Qadr - Abdullah Al Matroud.wav
+  baslik: Kur'an-ı Kerim · Kadir Sûresi – Abdullah el-Matrûd
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Chapter 52, At-Tur (Murattal) - Recitation of the Holy Qur'an.mp3
+  baslik: Kur'an-ı Kerim · Tûr Sûresi
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Ibrahim Al-Darsi reciting Az-Zumar surah, verses 68-72.mp3
+  baslik: Kur'an-ı Kerim · Zümer Sûresi 68-72 – İbrâhim ed-Dersî
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
+- tur: kuran
+  kaynak: commons
+  dosya: File:Ali Al-Hajjar reciting Al-Fath surah, verse 29.mp3
+  baslik: Kur'an-ı Kerim · Fetih Sûresi 29 – Ali el-Haccâr
+  onay: true
+  onaylayan: Claude (kullanıcı talebiyle; meta veriye göre seçildi, dinlenmedi)
+  onay_tarihi: '2026-12-18'
+  not: 'Kullanıcı ''sen seç, onayla'' dedi. Seçim: kari ve başlık bilgisi + lisans. Sesli kontrol yapılmadı; dinlenince onaylayan alanı güncellenmeli.'
