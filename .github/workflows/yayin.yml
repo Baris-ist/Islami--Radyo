@@ -25,6 +25,14 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
+      - name: Son haber bültenini al
+        run: |
+          mkdir -p web/bulten
+          if git fetch -q --depth=1 origin bulten 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C web/bulten && ls -la web/bulten
+          else
+            echo "Henüz haber bülteni yok"
+          fi
       - name: Testler
         run: python -m unittest discover -s tests -v && node tests/akis.test.js
       - name: Kataloğu doğrula ve akışı üret

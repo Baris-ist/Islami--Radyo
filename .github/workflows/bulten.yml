@@ -1,0 +1,70 @@
+name: Haber bülteni
+
+# Çift saatlerde (Türkiye saati: 00, 02, ... 22) yayınlanacak bülteni ~25 dk önceden hazırlar.
+# UTC çift saat :35 = Türkiye tek saat :35  ->  bir sonraki çift saatin bülteni.
+on:
+  schedule:
+    - cron: "35 0-22/2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bulten
+  cancel-in-progress: false
+
+jobs:
+  bulten:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+
+      - name: Anahtarlar tanımlı mı?
+        id: anahtar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ] && [ -n "$AZURE_SPEECH_KEY" ] && [ -n "$AZURE_SPEECH_REGION" ]; then
+            echo "hazir=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "hazir=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::ANTHROPIC_API_KEY, AZURE_SPEECH_KEY veya AZURE_SPEECH_REGION tanımlı değil. Sadece haberler listeleniyor (deneme)."
+            python scripts/bulten.py --deneme
+          fi
+
+      - name: Bülteni hazırla
+        if: steps.anahtar.outputs.hazir == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          AZURE_SES: ${{ vars.AZURE_SES }}
+        run: |
+          python scripts/bulten.py --cikti cikti | tee bulten.txt
+          { echo '```'; cat bulten.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      # Bülten, geçmişi şişirmemek için tek commit'lik ayrı bir dala (bulten) yazılır.
+      - name: Bülteni yayın dalına yükle
+        if: steps.anahtar.outputs.hazir == 'true' && hashFiles('cikti/bulten.json') != ''
+        run: |
+          cd cikti
+          git init -q -b bulten
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bulten.mp3 bulten.json
+          git commit -qm "Haber bülteni $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" bulten
+
+      - name: Siteyi güncelle
+        if: steps.anahtar.outputs.hazir == 'true' && hashFiles('cikti/bulten.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run yayin.yml --ref main

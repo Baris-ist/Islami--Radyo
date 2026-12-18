@@ -1,0 +1,55 @@
+# HABER BÜLTENİ KAYNAKLARI
+# scripts/bulten.py bu RSS akışlarından son 24 saatin haberlerini toplar.
+# Bülten metni YALNIZCA bu kaynaklardaki bilgilerden derlenir ve her haberde kaynak adı söylenir.
+#
+# filtre: true  -> genel haber akışı; yalnızca dini anahtar kelime geçen haberler alınır
+# filtre: false -> zaten dini konulu bir akış (tamamı değerlendirilir)
+
+rss:
+  - ad: Google Haberler (dini gündem)
+    url: "https://news.google.com/rss/search?q=Diyanet+OR+cami+OR+%22Mescid-i+Aksa%22+OR+hac+OR+umre+OR+M%C3%BCsl%C3%BCman+OR+%22%C4%B0slam+d%C3%BCnyas%C4%B1%22+when:1d&hl=tr&gl=TR&ceid=TR:tr"
+    filtre: false
+  - ad: Anadolu Ajansı
+    url: "https://www.aa.com.tr/tr/rss/default?cat=guncel"
+    filtre: true
+  - ad: Anadolu Ajansı (Dünya)
+    url: "https://www.aa.com.tr/tr/rss/default?cat=dunya"
+    filtre: true
+  - ad: TRT Haber
+    url: "https://www.trthaber.com/manset_articles.rss"
+    filtre: true
+
+# Genel akışlarda haberin alınması için başlık veya özette geçmesi gereken kelimeler (küçük harf).
+anahtar_kelimeler:
+  - diyanet
+  - cami
+  - camii
+  - mescid
+  - kabe
+  - hac
+  - umre
+  - ramazan
+  - bayram
+  - kurban
+  - oruç
+  - kur'an
+  - kuran
+  - müslüman
+  - islam
+  - imam
+  - müftü
+  - hutbe
+  - vakıf
+  - hafız
+  - ilahiyat
+  - kudüs
+  - aksa
+  - mevlid
+  - kandil
+
+# Kelime geçse bile alınmayacak haberler (ör. "imam" -> "İmamoğlu", "hac" -> "hacim").
+haric_kelimeler:
+  - imamoğlu
+  - hacim
+  - hacker
+  - islamabad

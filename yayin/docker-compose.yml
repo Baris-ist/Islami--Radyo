@@ -20,10 +20,11 @@ services:
     command: ["/yayin/radyo.liq"]
     environment:
       ICECAST_SOURCE_PASSWORD: ${ICECAST_SOURCE_PASSWORD}
+      TZ: "TRT-3"   # Türkiye saati (UTC+3); bülten çift saatlerde girer
     volumes:
       - ./:/yayin:ro
 
-  # Akış listesini her saat GitHub'daki güncel derlemeden çeker.
+  # Yayın listesini saatte bir, haber bültenini 5 dakikada bir GitHub'dan çeker.
   guncelleyici:
     image: alpine:3.20
     restart: unless-stopped
@@ -31,12 +32,8 @@ services:
       - ./:/yayin
     environment:
       M3U_URL: ${M3U_URL}
-    command: >
-      sh -c 'apk add --no-cache curl >/dev/null;
-             while true; do
-               curl -fsSL "$$M3U_URL" -o /tmp/y.m3u && grep -q "^#EXTM3U" /tmp/y.m3u && mv /tmp/y.m3u /yayin/yayin.m3u;
-               sleep 3600;
-             done'
+      BULTEN_URL: ${BULTEN_URL}
+    entrypoint: ["sh", "-c", "apk add --no-cache curl jq coreutils >/dev/null && exec sh /yayin/guncelle.sh"]
 
   # YouTube Canlı: radyo sesi + kapak görseli -> RTMP
   youtube:

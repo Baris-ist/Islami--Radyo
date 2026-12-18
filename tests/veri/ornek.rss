@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Örnek</title>
+<item><title>Diyanet İşleri Başkanı cuma hutbesini okudu</title><description>&lt;p&gt;Başkan, camide &lt;b&gt;cemaate&lt;/b&gt; seslendi.&lt;/p&gt;</description><link>https://ornek.org/1</link><pubDate>PUBDATE_YENI</pubDate></item>
+<item><title>Borsa günü yükselişle kapattı</title><description>Ekonomi haberi.</description><link>https://ornek.org/2</link><pubDate>PUBDATE_YENI</pubDate></item>
+<item><title>İmamoğlu açıklama yaptı</title><description>Siyaset.</description><link>https://ornek.org/3</link><pubDate>PUBDATE_YENI</pubDate></item>
+<item><title>Kabe'de yoğunluk sürüyor</title><description>Umre ziyaretçileri.</description><link>https://ornek.org/4</link><pubDate>PUBDATE_ESKI</pubDate></item>
+<item><title>Mescid-i Aksa'da teravih kılındı - Yeni Haber</title><description>x</description><link>https://ornek.org/5</link><pubDate>PUBDATE_YENI</pubDate><source url="https://yenihaber.org">Yeni Haber</source></item>
+<item><title>DİYANET işleri başkanı cuma hutbesini okudu</title><description>tekrar</description><link>https://ornek.org/6</link><pubDate>PUBDATE_YENI</pubDate></item>
+</channel></rss>

@@ -30,6 +30,28 @@ cd yayin && cp .env.ornek .env   # şifreleri değiştirin
 docker compose up -d
 ```
 
+## Haber bülteni (2 saatte bir, çift saatlerde)
+
+Türkiye saatiyle 00:00, 02:00 … 22:00'de en fazla 3 dakikalık dini haber bülteni yayınlanır.
+
+- **Kaynaklar:** `kaynaklar/haber_kaynaklari.yaml` içindeki RSS akışları (Google Haberler dini gündem, Anadolu Ajansı, TRT Haber).
+- **Metin:** Claude (Anthropic) yalnızca bu haberlerde yazanı, kaynağını söyleyerek ve yorum katmadan derler.
+  Listede olmayan bilgi eklemesi yasaktır; geçersiz kaynak numaraları otomatik atılır.
+- **Ses:** Microsoft Azure Neural TTS (varsayılan ses: `tr-TR-AhmetNeural`; kadın sesi için
+  Settings → Secrets and variables → Actions → Variables → `AZURE_SES` = `tr-TR-EmelNeural`).
+- **Şeffaflık:** Bülten başında yapay zekâ desteğiyle derlendiği söylenir.
+- **Tilavet kesilmez:** Bülten, o an çalan kayıt bittikten sonra girer.
+
+**Kurulum** – Depo → Settings → Secrets and variables → Actions → **New repository secret**:
+
+| Ad | Nereden |
+|---|---|
+| `ANTHROPIC_API_KEY` | platform.claude.com → API Keys |
+| `AZURE_SPEECH_KEY` | Azure Portal → Speech hizmeti → Keys and Endpoint → KEY 1 |
+| `AZURE_SPEECH_REGION` | Aynı sayfadaki Location/Region (ör. `westeurope`) |
+
+Anahtarlar yokken iş akışı yalnızca haberleri listeler (deneme modu), bülten üretmez.
+
 ## YouTube ve Twitch canlı yayını
 
 Radyo sesi, kapak görseli (`yayin/video/kapak.png`) ve ekranın altındaki "Şimdi çalıyor"

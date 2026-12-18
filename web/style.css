@@ -33,3 +33,6 @@ h2 { margin: 10px 0 4px; font-size: 19px; }
 .ses { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; }
 .ses input { width: 60%; accent-color: var(--yesil); }
 footer { margin-top: 20px; font-size: 11px; line-height: 1.5; opacity: .7; }
+.son-bulten { margin: 12px 0 0; font-size: 13px; }
+.son-bulten a { color: var(--yesil); font-weight: 600; text-decoration: none; border: 1px solid #c9d9cf;
+  padding: 6px 12px; border-radius: 99px; display: inline-block; }

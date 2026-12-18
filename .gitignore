@@ -1,3 +1,6 @@
 yayin/.env
 __pycache__/
 *.pyc
+cikti/
+web/bulten/
+yayin/bulten/

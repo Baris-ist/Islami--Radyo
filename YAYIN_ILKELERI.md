@@ -35,7 +35,14 @@ Onaylayan kişi şunları kontrol eder:
 Onaylayan kişi `onaylayan` alanına adını, `onay_tarihi` alanına tarihi yazar.
 Şüphe varsa onaylamayın: **eksik yayın, hatalı yayından iyidir.**
 
-## 3. Geri bildirim
+## 3. Haber bülteni
+
+- Yalnızca `kaynaklar/haber_kaynaklari.yaml`'daki haber kaynaklarına dayanır; her haberde kaynak adı söylenir.
+- Yorum, fetva, siyasi görüş, mezhep/grup kötüleme yoktur; şiddet haberleri ayrıntıya girmeden verilir.
+- Bülten yapay zekâ ile derlenir ve seslendirilir; bu, bülten başında dinleyiciye açıkça söylenir.
+- Hatalı bir bülten bildirilirse kaynak listesi ve kurallar gözden geçirilir.
+
+## 4. Geri bildirim
 
 Dinleyici bir hata bildirirse ilgili kaydın `onay` değeri `false` yapılır,
 kayıt bir sonraki derlemede yayından düşer, sonra yeniden incelenir.
