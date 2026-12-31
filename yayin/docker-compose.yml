@@ -16,13 +16,28 @@ services:
   liquidsoap:
     image: savonet/liquidsoap:v2.2.5
     restart: unless-stopped
-    depends_on: [icecast]
+    depends_on:
+      icecast: {condition: service_started}
+      sesler: {condition: service_healthy}   # en az bir kayıt inince başlar
     command: ["/yayin/radyo.liq"]
     environment:
       ICECAST_SOURCE_PASSWORD: ${ICECAST_SOURCE_PASSWORD}
       TZ: "TRT-3"   # Türkiye saati (UTC+3); bülten çift saatlerde girer
     volumes:
       - ./:/yayin:ro
+
+  # Ses dosyalarını bir kez sunucuya indirir; yayın yerel dosyalardan çalar.
+  sesler:
+    image: alpine:3.20
+    restart: unless-stopped
+    volumes:
+      - ./:/yayin
+    entrypoint: ["sh", "-c", "apk add --no-cache curl coreutils >/dev/null && exec sh /yayin/sesler.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "grep -q '^/' /yayin/yerel.m3u"]
+      interval: 5s
+      timeout: 5s
+      retries: 360   # kaynak site yavaşsa 30 dakikaya kadar bekle
 
   # Yayın listesini saatte bir, haber bültenini 5 dakikada bir GitHub'dan çeker.
   guncelleyici:

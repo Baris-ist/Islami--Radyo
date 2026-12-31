@@ -30,6 +30,10 @@ cd yayin && cp .env.ornek .env   # şifreleri değiştirin
 docker compose up -d
 ```
 
+Ses dosyaları yayın sırasında kaynaktan çekilmez: `yayin/sesler.sh` her kaydı bir kez `yayin/sesler/` klasörüne
+indirir, radyo yerel dosyalardan çalar. Kaynak site isteği reddederse kayıt 5 dakika sonra yeniden denenir.
+İlk açılışta radyo, ilk kayıt inince başlar. İndirmeyi izlemek için: `docker compose logs -f sesler`
+
 ## Haber bülteni (2 saatte bir, çift saatlerde)
 
 Türkiye saatiyle 00:00, 02:00 … 22:00'de en fazla 3 dakikalık dini haber bülteni yayınlanır.

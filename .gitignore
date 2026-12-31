@@ -4,3 +4,7 @@ __pycache__/
 cikti/
 web/bulten/
 yayin/bulten/
+
+# Sunucuda oluşan yerel ses dosyaları
+yayin/sesler/
+yayin/yerel.m3u*

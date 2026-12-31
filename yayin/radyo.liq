@@ -1,4 +1,4 @@
-# Liquidsoap 2.x: yayin.m3u'yu sırayla, sonsuz döngüde Icecast'e yayınlar.
+# Liquidsoap 2.x: yerel.m3u'yu (sesler.sh'nin sunucuya indirdiği kayıtlar) sırayla, sonsuz döngüde Icecast'e yayınlar.
 # Çift saatlerde (Türkiye saati) haber bültenini, o an çalan kayıt BİTİNCE araya alır (tilavet kesilmez).
 settings.log.stdout := true
 settings.log.file := false
@@ -6,8 +6,8 @@ settings.log.file := false
 sifre = environment.get(default="degistir-beni", "ICECAST_SOURCE_PASSWORD")
 bulten_dosyasi = "/yayin/bulten/bulten.mp3"
 
-# reload_mode="watch": yayin.m3u güncellenince (derle.py) yeni akış otomatik devreye girer.
-akis = playlist(mode="normal", reload_mode="watch", "/yayin/yayin.m3u")
+# reload_mode="watch": yerel.m3u güncellenince (sesler.sh) yeni akış otomatik devreye girer.
+akis = playlist(mode="normal", reload_mode="watch", "/yayin/yerel.m3u")
 
 # Haber bülteni kuyruğu
 bulten = request.queue(id="bulten")
